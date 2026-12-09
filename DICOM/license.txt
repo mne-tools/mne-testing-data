@@ -1,0 +1,9 @@
+These files contain synthetic signals generated for testing purposes only:
+three files were written by a DICOM EEG converter of the author, and
+dicomwf_0.3.0.dcm by dicomwf 0.3.0 (https://gitlab.inria.fr/openvibe/dicomwf)
+from a synthetic MNE RawArray.
+
+No real subject data is included.
+
+License: CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
